@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Ankita1625
 - 👀 I’m interested in ... learning more and more and explore.
-- 🌱 I’m currently learning ... automation and robotics
+- 🌱 I’m studied ... automation and robotics
 - 💞️ I’m looking to collaborate on ... projects 
 
 
